@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Study Groups — LearnHub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+
+<body>
+    <div class="app d-flex">
+        <nav class="sidebar bg-white shadow-sm">
+            <div class="sidebar-top px-3 py-4 d-flex align-items-center">
+                <div class="logo me-2">LH</div>
+                <div>
+                    <h6 class="mb-0">LearnHub</h6>
+                    <small class="text-muted">Community Learning</small>
+                </div>
+            </div>
+            <ul class="nav flex-column px-2 mt-3">
+                <li class="nav-item"><a class="nav-link" href="../index.html"><i class="bi bi-house-door-fill me-2"></i>
+                        Dashboard</a></li>
+                <li class="nav-item"><a class="nav-link" href="learning-paths.html"><i class="bi bi-book-half me-2"></i>
+                        Learning Paths</a></li>
+                <li class="nav-item"><a class="nav-link" href="ask-tutor.html"><i
+                            class="bi bi-question-circle me-2"></i> Ask a Tutor</a></li>
+                <li class="nav-item"><a class="nav-link active" href="study-groups.html"><i
+                            class="bi bi-people me-2"></i>
+                        Study Groups</a></li>
+                <li class="nav-item"><a class="nav-link" href="live-sessions.html"><i
+                            class="bi bi-camera-video me-2"></i> Live Sessions</a></li>
+                <li class="nav-item"><a class="nav-link" href="learning-tools.html"><i class="bi bi-tools me-2"></i>
+                        Learning Tools</a></li>
+            </ul>
+
+            <div class="sidebar-bottom p-3">
+                <div class="user d-flex align-items-center">
+                    <div id="sidebarAvatar" class="rounded-circle me-2"
+                        style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; font-weight: bold; font-size: 16px;">
+                        U
+                    </div>
+                    <div>
+                        <div class="fw-bold">User</div>
+                        <small class="text-muted"><a href="profile.html"
+                                style="color: #667eea; text-decoration: none;">View Profile</a></small>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <div class="flex-fill">
+            <header class="topbar d-flex align-items-center justify-content-between px-4 py-3 border-bottom bg-white">
+                <h4 class="mb-0">Study Groups</h4>
+                <a class="btn btn-success" href="#">Create Group</a>
+            </header>
+
+            <main class="p-4">
+                <div class="container">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="card p-3">
+                                <div class="d-flex align-items-start mb-3">
+                                    <div class="icon-circle bg-primary text-white me-3">
+                                        <i class="bi bi-mortarboard-fill"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="mb-1">STEM Club</h5>
+                                        <p class="text-muted mb-0">Active now — 8 members</p>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <span class="badge bg-info me-2">Mathematics</span>
+                                    <span class="badge bg-success me-2">Physics</span>
+                                    <span class="badge bg-warning text-dark">Chemistry</span>
+                                </div>
+                                <p class="small text-muted">Join our WhatsApp group for collaborative learning and
+                                    discussions!</p>
+                                <a class="btn btn-sm btn-success whatsapp-btn"
+                                    href="https://wa.me/2347034755802?text=Hi!%20I%20want%20to%20join%20the%20STEM%20Club%20study%20group"
+                                    target="_blank">
+                                    <i class="bi bi-whatsapp me-2"></i>Join via WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card p-3">
+                                <div class="d-flex align-items-start mb-3">
+                                    <div class="icon-circle bg-purple text-white me-3">
+                                        <i class="bi bi-pencil-fill"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="mb-1">Essay Writers</h5>
+                                        <p class="text-muted mb-0">Writing practice and peer reviews</p>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <span class="badge bg-primary me-2">English</span>
+                                    <span class="badge bg-secondary">Literature</span>
+                                </div>
+                                <p class="small text-muted">Improve your writing skills with fellow students!</p>
+                                <a class="btn btn-sm btn-success whatsapp-btn"
+                                    href="https://wa.me/2347034755802?text=Hi!%20I%20want%20to%20join%20the%20Essay%20Writers%20study%20group"
+                                    target="_blank">
+                                    <i class="bi bi-whatsapp me-2"></i>Join via WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card p-3">
+                                <div class="d-flex align-items-start mb-3">
+                                    <div class="icon-circle bg-success text-white me-3">
+                                        <i class="bi bi-book-fill"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="mb-1">Biology Masters</h5>
+                                        <p class="text-muted mb-0">Life sciences & lab discussions — 12 members</p>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <span class="badge bg-success me-2">Biology</span>
+                                    <span class="badge bg-info">Anatomy</span>
+                                </div>
+                                <p class="small text-muted">Explore the wonders of life with us!</p>
+                                <a class="btn btn-sm btn-success whatsapp-btn"
+                                    href="https://wa.me/2347034755802?text=Hi!%20I%20want%20to%20join%20the%20Biology%20Masters%20study%20group"
+                                    target="_blank">
+                                    <i class="bi bi-whatsapp me-2"></i>Join via WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card p-3">
+                                <div class="d-flex align-items-start mb-3">
+                                    <div class="icon-circle bg-orange text-white me-3">
+                                        <i class="bi bi-calculator-fill"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="mb-1">Calculus Warriors</h5>
+                                        <p class="text-muted mb-0">Advanced math problem solving — 6 members</p>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <span class="badge bg-danger me-2">Calculus</span>
+                                    <span class="badge bg-warning text-dark">Algebra</span>
+                                </div>
+                                <p class="small text-muted">Tackle complex math problems together!</p>
+                                <a class="btn btn-sm btn-success whatsapp-btn"
+                                    href="https://wa.me/2347034755802?text=Hi!%20I%20want%20to%20join%20the%20Calculus%20Warriors%20study%20group"
+                                    target="_blank">
+                                    <i class="bi bi-whatsapp me-2"></i>Join via WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script>
+        // Add WhatsApp animation on click
+        document.querySelectorAll('.whatsapp-btn').forEach(btn => {
+            btn.addEventListener('click', function (e) {
+                this.innerHTML = '<i class="bi bi-check-circle me-2"></i>Opening WhatsApp...';
+                this.style.background = 'linear-gradient(135deg, #128C7E, #075E54)';
+
+                // Confetti effect
+                for (let i = 0; i < 10; i++) {
+                    setTimeout(() => {
+                        const confetti = document.createElement('div');
+                        confetti.textContent = '💬';
+                        confetti.style.position = 'fixed';
+                        confetti.style.top = this.getBoundingClientRect().top + 'px';
+                        confetti.style.left = this.getBoundingClientRect().left + Math.random() * 100 + 'px';
+                        confetti.style.fontSize = '20px';
+                        confetti.style.zIndex = '9999';
+                        confetti.style.animation = 'float 2s ease-out';
+                        document.body.appendChild(confetti);
+                        setTimeout(() => confetti.remove(), 2000);
+                    }, i * 50);
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
